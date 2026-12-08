@@ -1,4 +1,4 @@
-# 나만의 MVP 스타터
+# Dockja
 
 허들링 클럽 6회차 사이클 "나만의 MVP 만들고 홍보하기"에서 쓰는 시작용 템플릿이에요.
 Next.js(App Router, TypeScript)와 Tailwind CSS로 만들어져 있어요.

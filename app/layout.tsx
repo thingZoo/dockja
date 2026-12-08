@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "나만의 MVP",
+  title: "Dockja",
   description: "허들링 클럽 MVP 스타터 템플릿",
 };
 
